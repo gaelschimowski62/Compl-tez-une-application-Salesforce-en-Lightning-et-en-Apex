@@ -5,8 +5,8 @@
       "default": true
     }
   ],
-  "name": "OCR_Projet3",
+  "name": "projet3",
   "namespace": "",
-  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sfdcLoginUrl": "https://orgfarm-30c6937a71-dev-ed.develop.my.salesforce.com",
   "sourceApiVersion": "68.0"
 }
