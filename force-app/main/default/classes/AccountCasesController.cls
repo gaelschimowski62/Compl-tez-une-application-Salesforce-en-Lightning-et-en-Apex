@@ -29,14 +29,14 @@ public with sharing class AccountCasesController {
 
 
         // Requete SOQL qui permet de recupérer toute la liste des requetes attachées au compte
-        List<Case> casesList = [
-            SELECT Id, Subject, Status, Priority
+           List<Case> casesList = [
+            SELECT Id, Subject, Status, Priority, AccountId
             FROM Case
             WHERE AccountId = :accountId
-            AND Subject LIKE :searchTerm // recherche des requetes ayant pour sujet saisit dans l'input
-            ORDER BY CreatedDate DESC //plus récente à la ancienne
-            LIMIT 5 // uniquement les 5 premieres résultats de la demande
-        ];
+            AND Subject LIKE :searchTerm
+            ORDER BY CreatedDate DESC
+            LIMIT 5
+];
 
         return casesList;// renvoi les résultats à Javascript... pour afficher via le HTML
     }
